@@ -11,7 +11,7 @@ Can change label  | x        | x       |
 Can delete label   | x |      | 
 Can view label   | x | x      | 
 Can export data*   |  |      | x
-Can import data*   |  | x      | x
+Can import data*   |  |       | x
 Can add project   |  |       | | x
 Can view project   |  |       | | x
 Can change project   |  |       | | x
