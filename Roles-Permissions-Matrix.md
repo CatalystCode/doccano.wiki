@@ -1,4 +1,4 @@
-Permissions | Label Manager | Label Reviewer     | Data Manager
+Permission ↓ / Role → | Label Manager | Label Reviewer     | Data Manager
 ------- | ---------------- | ---------- | ---------:
 Can add label  | x |  | 
 Can change label  | x        | x       | 
