@@ -20,3 +20,14 @@ Can add document annotation   |  |       | ||x
 Can view document annotation   |  |       | ||x
 Can change document annotation   |  |       | ||x
 Can delete document annotation   |  |       | ||x
+
+
+Currently following permissions are implemented in doccano:
+
+Permission | Detail | File     
+------- | ---------------- | ----------:
+IsProjectUser| Validate user has access to the project| permissions.py
+IsAdminUserAndWriteOnly| Validate request is of type 'GET' or 'HEAD' or 'OPTIONS' | permissions.py
+IsOwnAnnotation| Validate user access to the annotation | permissions.py
+
+
