@@ -1,4 +1,10 @@
-Permission ↓ / Role → | Label Manager | Label Reviewer     | Data Manager   | Project Admin   
+The following table represents logical association b/w roles and permissions in doccano. 
+
+Permissions(P) are represented by the rows and Roles(R) by the columns.
+
+*Not currently available but can be added.
+
+P ↓ / R → | Label Manager | Label Reviewer     | Data Manager   | Project Admin   
 ------- | ---------------- | ---------- | ---------| ---------:
 Can add label  | x |  | 
 Can change label  | x        | x       | 
