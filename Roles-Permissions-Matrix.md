@@ -24,10 +24,10 @@ Can delete document annotation   |  |       | ||x
 
 Currently following permissions are implemented in doccano:
 
-Permission | Detail | File     
-------- | ---------------- | ----------:
-IsProjectUser| Validate user has access to the project| permissions.py
-IsAdminUserAndWriteOnly| Validate request is of type 'GET' or 'HEAD' or 'OPTIONS' | permissions.py
-IsOwnAnnotation| Validate user access to the annotation | permissions.py
-
+Permission | Condition 
+:------- |  :----------
+IsProjectUser| User has access to the project.
+IsAdminUserAndWriteOnly| Request is of type 'GET' or 'HEAD' or 'OPTIONS'. If not then user must have ```is_staff``` level access. 
+IsOwnAnnotation| Validate user access to the annotation. 
+IsAuthenticated | User is authenticated. 
 
