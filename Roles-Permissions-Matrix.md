@@ -1,4 +1,6 @@
-The following table represents logical association b/w roles and permissions in doccano. 
+The following table represents the proposed association b/w roles and permissions in doccano. Currently, roles are not implemented so following permissions are not used during authorization. 
+
+Doccano does rely on Django default permissions <<link>> and also extend them to perform user authorization. This is explained in a later section titled "Authorization in Doccano"   
 
 Permissions(P) are represented by the rows and Roles(R) by the columns.
 
@@ -22,12 +24,24 @@ Can change document annotation   |  |       | ||x
 Can delete document annotation   |  |       | ||x
 
 
-Currently following permissions are implemented in doccano:
+## Authorization in Doccano
 
 Permission | Condition 
 :------- |  :----------
 IsProjectUser| User has access to the project.
 IsAdminUserAndWriteOnly| Request is of type 'GET' or 'HEAD' or 'OPTIONS'. If not then user must have ```is_staff``` level access. 
-IsOwnAnnotation| Validate user access to the annotation. 
+IsOwnAnnotation| User has access to an annotation. 
 IsAuthenticated | User is authenticated. 
+IsAdminUser | Allows access only to admin users.
+IsAuthenticatedOrReadOnly | The request is authenticated as a user, or is a read-only request.
+
+Following is the list of views <<link>> in Doccano along with the autorization check(s). When more than on check is performed all of the them need to be passed for the user to be authorzed. 
+
+View | Authorization Check(s) 
+:------- |  :----------
+Me| IsAuthenticated
+Features| IsAuthenticated,IsAdminUserAndWriteOnly
+ProjectList| 
+
+
 
