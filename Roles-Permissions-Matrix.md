@@ -33,15 +33,26 @@ IsAdminUserAndWriteOnly| Request is of type 'GET' or 'HEAD' or 'OPTIONS'. If not
 IsOwnAnnotation| User has access to an annotation. 
 IsAuthenticated | User is authenticated. 
 IsAdminUser | Allows access only to admin users.
-IsAuthenticatedOrReadOnly | The request is authenticated as a user, or is a read-only request.
+IsAuthenticatedOrReadOnly | The request is authenticated as a user or is a read-only request.
 
-Following is the list of views <<link>> in Doccano along with the autorization check(s). When more than on check is performed all of the them need to be passed for the user to be authorzed. 
+Following is the list of views <<link>> in Doccano along with the authorization check(s). When more than one check is performed all of them need to be passed for the user to be authorized. 
 
 View | Authorization Check(s) 
 :------- |  :----------
 Me| IsAuthenticated
-Features| IsAuthenticated,IsAdminUserAndWriteOnly
-ProjectList| 
+Features| IsAuthenticated
+ProjectList| IsAuthenticated, IsAdminUserAndWriteOnly
+ProjectDetail| IsAuthenticated, IsProjectUser, IsAdminUserAndWriteOnly
+StatisticsAPI| IsAuthenticated, IsAdminUserAndWriteOnly
+ApproveLabelsAPI| IsAuthenticated, IsProjectUser, IsAdminUser
+LabelList| IsAuthenticated, IsProjectUser, IsAdminUserAndWriteOnly
+DocumentList| IsAuthenticated, IsProjectUser, IsAdminUserAndWriteOnly
+DocumentDetail| IsAuthenticated, IsProjectUser, IsAdminUserAndWriteOnly
+AnnotationDetail| IsAuthenticated, IsProjectUser, IsOwnAnnotation
+TextUploadAPI | IsAuthenticated, IsProjectUser, IsAdminUser
+CloudUploadAPI |  IsAuthenticated, IsProjectUser, IsAdminUser
+TextDownloadAPI | IsAuthenticated, IsProjectUser, IsAdminUser
+
 
 
 
