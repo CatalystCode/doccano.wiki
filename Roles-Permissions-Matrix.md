@@ -35,7 +35,7 @@ Permission | Condition
 [IsAdminUser](https://github.com/encode/django-rest-framework/blob/master/rest_framework/permissions.py#L140) | Allows access only to admin users.
 [IsAuthenticatedOrReadOnly](https://github.com/encode/django-rest-framework/blob/master/rest_framework/permissions.py#L149)| The request is authenticated as a user or is a read-only request.
 
-Following is the list of views <<link>> in Doccano along with the authorization check(s). When more than one check is performed all of them need to be passed for the user to be authorized. 
+Following is the list of views [views.py](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py)  Doccano along with the authorization check(s). When more than one check is performed all of them need to be passed for the user to be authorized. 
 
 View | Authorization Check(s) 
 :------- |  :----------
@@ -54,5 +54,20 @@ View | Authorization Check(s)
 [TextUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L203) | IsAuthenticated, IsProjectUser, IsAdminUser
 [CloudUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L242)|  IsAuthenticated, IsProjectUser, IsAdminUser
 [TextDownloadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L293) | IsAuthenticated, IsProjectUser, IsAdminUser
+
+## Example - Implementing Custom Roles
+
+Let's take a canonical example and create a new role ``Data Manager`` with two permissions. Permissions are created from scratch to demonstrate ability to add new permissions. 
+
+* Can export data    
+* Can import data
+
+Next, create a new group ``Data Manager`` and assign in relevant permissions.
+
+
+
+
+
+
 
 
