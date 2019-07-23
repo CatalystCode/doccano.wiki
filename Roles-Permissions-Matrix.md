@@ -55,14 +55,9 @@ View | Authorization Check(s)
 [CloudUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L242)|  IsAuthenticated, IsProjectUser, IsAdminUser
 [TextDownloadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L293) | IsAuthenticated, IsProjectUser, IsAdminUser
 
-## Example - Implementing Custom Roles
 
-Let's take a canonical example and create a new role ``Data Manager`` with two permissions. Permissions are created from scratch to demonstrate ability to add new permissions. 
 
-* Can export data    
-* Can import data
 
-Next, create a new group ``Data Manager`` and assign in relevant permissions.
 
 
 
