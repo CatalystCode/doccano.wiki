@@ -35,7 +35,7 @@ Permission | Condition
 [IsAdminUser](https://github.com/encode/django-rest-framework/blob/master/rest_framework/permissions.py#L140) | Allows access only to admin users.
 [IsAuthenticatedOrReadOnly](https://github.com/encode/django-rest-framework/blob/master/rest_framework/permissions.py#L149)| The request is authenticated as a user or is a read-only request.
 
-Following is the list of views [views.py](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py)  Doccano along with the authorization check(s). When more than one check is performed all of them need to be passed for the user to be authorized. 
+Following is the list of views [views.py](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py)  in Doccano along with the authorization check(s) used. When more than one check is performed all of them need to be passed for the user to be authorized. 
 
 View | Authorization Check(s) 
 :------- |  :----------
