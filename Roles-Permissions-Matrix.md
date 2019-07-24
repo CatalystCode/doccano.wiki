@@ -8,21 +8,21 @@ Views(V) are represented by the rows and Roles(R) by the columns.
 
 V ↓ / R → | Global Admin  | Annotator | Annotation Approval
 ------- |  ---------| ------- |  ---------:
-[Me](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L27)| x
-[Features](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L35)| x
-[ProjectList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L44)| x 
-[ProjectDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L56)| x
-[StatisticsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L63)| x
-[ApproveLabelsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L99)| x
-[LabelList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L110)| x
-[LabelDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L124)| x
-[DocumentList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131) | x
-[DocumentDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131)| x
-[AnnotationList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L162) | x
-[AnnotationDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L187)| x
-[TextUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L203) | x
-[CloudUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L242)|  x
-[TextDownloadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L293) | x
+[Me](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L27)| x | x| x
+[Features](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L35)| x |x|x
+[ProjectList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L44)| x |x|x 
+[ProjectDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L56)| x|x|x
+[StatisticsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L63)| x|x|x
+[ApproveLabelsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L99)| x | |x
+[LabelList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L110)| x|x|x
+[LabelDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L124)| x|x|x
+[DocumentList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131) | x|x|x
+[DocumentDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131)| x|x|x
+[AnnotationList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L162) | x|x|x
+[AnnotationDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L187)| x|x|x
+[TextUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L203) | x|
+[CloudUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L242)|  x|
+[TextDownloadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L293) | x|
 
 
 
