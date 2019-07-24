@@ -1,6 +1,6 @@
 Doccano relies on Django [REST framework permissions](https://www.django-rest-framework.org/api-guide/permissions/) ([permissions.py](https://github.com/encode/django-rest-framework/blob/master/rest_framework/permissions.py)) and also extend them [permissions.py](https://github.com/chakki-works/doccano/blob/master/app/api/permissions.py) to perform user authorization. This is explained in a later section titled [Authorization in Doccano](#authorization-in-Doccano)
 
-The following table represents the proposed roles and access to views in Doccano.
+The following table represents the proposed roles and their access to the views in Doccano.
 
 Views(V) are represented by the rows and Roles(R) by the columns.
 
@@ -59,7 +59,9 @@ View | Authorization Check(s)
 
 
 
+## Proposed Design
 
+![Roles](https://github.com/rbinrais/doccano/blob/master/docs/roles.png?raw=true)
 
 
 
