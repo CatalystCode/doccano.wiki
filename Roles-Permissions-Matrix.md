@@ -6,8 +6,8 @@ Views(V) are represented by the rows and Roles(R) by the columns.
 
 *Not currently available but can be added.
 
-V ↓ / R → | Global Admin  | 
-------- |  ---------:
+V ↓ / R → | Global Admin  | Annotator | Annotator Approval
+------- |  ---------| ------- |  ---------:
 [Me](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L27)| x
 [Features](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L35)| x
 [ProjectList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L44)| x 
@@ -62,7 +62,6 @@ View | Authorization Check(s)
 ## Proposed Design
 
 ![Roles](https://github.com/rbinrais/doccano/blob/master/docs/roles.png?raw=true)
-
 
 
 
