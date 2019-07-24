@@ -1,35 +1,29 @@
 Doccano relies on Django [REST framework permissions](https://www.django-rest-framework.org/api-guide/permissions/) ([permissions.py](https://github.com/encode/django-rest-framework/blob/master/rest_framework/permissions.py)) and also extend them [permissions.py](https://github.com/chakki-works/doccano/blob/master/app/api/permissions.py) to perform user authorization. This is explained in a later section titled [Authorization in Doccano](#authorization-in-Doccano)
 
-The following table represents the proposed association b/w roles and permissions in Doccano. Currently, roles are not implemented so following permissions are not used during authorization of a user. 
+The following table represents the proposed roles and access to views in Doccano.
 
-Permissions(P) are represented by the rows and Roles(R) by the columns.
+Views(V) are represented by the rows and Roles(R) by the columns.
 
 *Not currently available but can be added.
 
-P ↓ / R → | Label Manager | Label Reviewer     | Data Manager   | Project Admin  | Annotator | Editor 
-------- | ---------------- | ---------- | ---------| --------- | --------- | ---------:
-Can add label  | x |  | 
-Can change label  | x        | x       | 
-Can delete label   | x |      | 
-Can view label   | x | x      | 
-Can export data*   |  |      | x
-Can import data*   |  |       | x
-Can add project   |  |       | | x
-Can view project   |  |       | | x
-Can change project   |  |       | | x
-Can delete project   |  |       | |x
-Can add document annotation   |  |       | ||x|x
-Can view document annotation   |  |       | ||x|x
-Can change document annotation   |  |       | ||x|x
-Can delete document annotation   |  |       | |||x
-Can add seq2seq annotation   |  |       | ||x |x
-Can view seq2seq annotation   |  |       | ||x|x 
-Can change seq2seq annotation   |  |       | ||x| x
-Can delete seq2seq annotation   |  |       | || |x
-Can add sequence annotation   |  |       | ||x |x
-Can view sequence annotation   |  |       | ||x|x 
-Can change sequence annotation   |  |       | ||x| x
-Can delete sequence annotation   |  |       | || |x
+V ↓ / R → | Global Admin  | 
+------- |  ---------:
+[Me](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L27)| x
+[Features](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L35)| x
+[ProjectList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L44)| x 
+[ProjectDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L56)| x
+[StatisticsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L63)| x
+[ApproveLabelsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L99)| x
+[LabelList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L110)| x
+[LabelDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L124)| x
+[DocumentList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131) | x
+[DocumentDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131)| x
+[AnnotationList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L162) | x
+[AnnotationDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L187)| x
+[TextUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L203) | x
+[CloudUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L242)|  x
+[TextDownloadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L293) | x
+
 
 
 ## Authorization in Doccano
