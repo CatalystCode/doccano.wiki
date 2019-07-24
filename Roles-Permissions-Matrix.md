@@ -6,7 +6,7 @@ Views(V) are represented by the rows and Roles(R) by the columns.
 
 *Not currently available but can be added.
 
-V ↓ / R → | Global Admin  | Annotator | Annotator Approval
+V ↓ / R → | Global Admin  | Annotator | Annotation Approval
 ------- |  ---------| ------- |  ---------:
 [Me](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L27)| x
 [Features](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L35)| x
