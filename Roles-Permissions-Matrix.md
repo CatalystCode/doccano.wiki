@@ -6,24 +6,23 @@ Views(V) are represented by the rows and Roles(R) by the columns.
 
 *Not currently available but can be added.
 
-V ↓ / R → | Global Admin  | Annotator | Annotation Approver
-------- |  ---------| ------- |  ---------:
-[Me](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L27)| x | x| x
-[Features](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L35)| x |x|x
-[ProjectList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L44)| x |x|x 
-[ProjectDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L56)| x|x|x
-[StatisticsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L63)| x|x|x
-[ApproveLabelsAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L99)| x | |x
-[LabelList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L110)| x|x|x
-[LabelDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L124)| x|x|x
-[DocumentList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131) | x|x|x
-[DocumentDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L131)| x|x|x
-[AnnotationList](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L162) | x|x|x
-[AnnotationDetail](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L187)| x|x|x
-[TextUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L203) | x|
-[CloudUploadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L242)|  x|
-[TextDownloadAPI](https://github.com/CatalystCode/doccano/blob/master/app/api/views.py#L293) | x|
-
+View ↓ / Role →  | Project Admin  | Annotator | Annotation Approver |
+---------------- |  ------------- | --------- | ------------------- |
+Me               | x              | x         | x                   |
+Features         | x              |x          | x                   |
+ProjectList      | x              |x          | x                   | 
+ProjectDetail    | x              |x          | x                   |
+StatisticsAPI    | x              |x          | x                   |
+ApproveLabelsAPI | x              |           | x                   |
+LabelList        | x              |x          | x                   |
+LabelDetail      | x              |x          | x                   |
+DocumentList     | x              |x          | x                   |
+DocumentDetail   | x              |x          | x                   |
+AnnotationList   | x              |x          | x                   |
+AnnotationDetail | x              |x          | x                   |
+TextUploadAPI    | x              |           |                     |
+CloudUploadAPI   | x              |           |                     |
+TextDownloadAPI  | x              |           |                     |
 
 
 ## Authorization in Doccano
